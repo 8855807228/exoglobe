@@ -5,21 +5,14 @@ const LandingPage: React.FC = () => {
   const navigate = useNavigate()
 
   return (
-    <div className="landing-page" style={{
-      minHeight: '100vh',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      padding: '2rem',
-      background: 'var(--bg-gradient, linear-gradient(180deg,#fffaf0,#fff))'
-    }}>
-      <div style={{textAlign: 'center', maxWidth: 720}}>
-        <h1 style={{fontSize: '2rem', marginBottom: '0.5rem'}}>Thank you for reaching out</h1>
-        <p style={{color: 'var(--muted,#666)', marginBottom: '1.25rem'}}>We received your message and will get back to you shortly.</p>
+    <div className="landing-page">
+      <div className="landing-page-inner">
+        <h1>Welcome to Exoglobe India Pvt. Ltd.</h1>
+        <div className="welcome-line">We’re delighted to have you visit us! Discover the purity and tradition of Indian agriculture, directly from our farms to your table.</div>
+        <p>Thank you for reaching out. We received your message and will get back to you shortly.</p>
         <button
           onClick={() => navigate('/home')}
           className="btn primary"
-          style={{padding: '0.75rem 1.25rem', fontSize: '1rem'}}
         >
           Go to Home
         </button>

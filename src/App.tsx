@@ -56,8 +56,10 @@ function AppInner() {
       {!isLanding && (
         <footer className="site-footer">
           <div className="site-container">
-            <div>© {new Date().getFullYear()} Exoglobe India Private Limited</div>
-            <div>Delivering Indian spices worldwide</div>
+            <div>
+              © {new Date().getFullYear()} Exoglobe India Private Limited
+              <div style={{ fontSize: '0.95rem', opacity: 0.85 }}>Delivering Indian spices worldwide</div>
+            </div>
           </div>
         </footer>
       )}

@@ -1,19 +1,21 @@
 import React from 'react';
+import TurmericImg from '../assets/Turmeric.jpeg';
+import RedChilliImg from '../assets/Red chilli.jpeg';
 
 const ProductsTeaser: React.FC = () => (
   <section className="products-teaser">
     <h2>Our Products</h2>
     <div className="product-highlights">
       <div className="product-item">
-  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Turmeric" />
+        <img src={TurmericImg} alt="Turmeric" />
         <h3>Turmeric</h3>
       </div>
       <div className="product-item">
-  <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Red Dried Chili" />
+        <img src={RedChilliImg} alt="Red Dried Chili" />
         <h3>Red Dried Chilies</h3>
       </div>
     </div>
-    <a href="/products" className="cta-btn">Explore Products</a>
+    <a href="/products" className="cta-btn cta-accent">Explore Products</a>
   </section>
 );
 
